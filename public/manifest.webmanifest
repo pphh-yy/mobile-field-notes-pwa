@@ -1,0 +1,10 @@
+{
+  "name": "Field Notes PWA",
+  "short_name": "FieldNotes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "description": "Coursework PWA for on-device CRUD and hardware APIs.",
+  "icons": []
+}
